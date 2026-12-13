@@ -10,7 +10,7 @@
 
 B.S. in Computer Science. 
 
-Currently working in the energy/power industry and actively developing skills in plant/station IT operations and office automation. 
+I work as an **Electrical Maintenance Engineer** at a power plant, where I also help with IT and automation. Software is what I enjoy most, and I build native macOS apps like WiFi Lens independently.
 
 Interested in engineering efficiency, data processing, and building practical tools to improve real-world workflows.
 
@@ -21,7 +21,7 @@ Interested in engineering efficiency, data processing, and building practical to
 </picture>
 
 <p>
-  <img src="https://img.shields.io/badge/Electrical%20Engineer-4B8BBE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Electrical%20Maintenance%20Engineer-4B8BBE?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Programmer-6E40C9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/English-Technical%20Reading-2E8B57?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Japanese-N2-1F75FE?style=for-the-badge" />
